@@ -1,0 +1,25 @@
+{
+    "name": "AI Race.toshare",
+    "description": "",
+    "dependencies": {
+        "device": "*",
+        "ai race": "pub:55555-11920-72167-75668"
+    },
+    "files": [
+        "main.blocks",
+        "main.ts",
+        "README.md",
+        "assets.json"
+    ],
+    "testFiles": [
+        "test.ts"
+    ],
+    "targetVersions": {
+        "target": "4.1.34",
+        "targetId": "arcade"
+    },
+    "supportedTargets": [
+        "arcade"
+    ],
+    "preferredEditor": "blocksprj"
+}
